@@ -17,7 +17,7 @@
 
 import { createInterface } from 'node:readline';
 
-const VERSION = '0.1.0';
+const VERSION = '0.1.1';
 const args = process.argv.slice(2);
 const flag = (name) => {
   const i = args.indexOf(name);

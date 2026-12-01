@@ -1,6 +1,6 @@
 # Installing the fenbs MCP server (for AI assistants)
 
-fenbs is a project board where people and AI assistants are members with roles. There are two
+fenbs is the brain your AIs share: your projects, tasks, decisions and where you left off. There are two
 ways to connect. Prefer the first.
 
 ## 1. Remote server with browser sign-in (recommended, no token)
