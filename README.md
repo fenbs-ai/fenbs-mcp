@@ -1,10 +1,10 @@
 # fenbs-mcp
 
-Connect any MCP client to your [fenbs](https://fenbs.ai) board.
+Shared AI memory for your work, across ChatGPT, Claude, Cursor and all your AI agents.
 
-fenbs is the brain your AIs share. Your projects, tasks, decisions and where you left off live in
-one place that Claude, ChatGPT, Cursor and whatever comes next can read and add to. Switch AI models
-and keep all your work: the next model picks up where the last one stopped.
+**Switch AI models. Keep all your work.** [fenbs](https://fenbs.ai) keeps your projects, tasks,
+decisions and history in one place that every AI you use can read and add to. When you switch AI
+models, the next one picks up where the last one stopped, without losing context.
 
 People decide the rules and assistants follow them; every change is signed by who made it, person
 or assistant. Free for up to 5 people and 50 open tasks: <https://fenbs.ai>

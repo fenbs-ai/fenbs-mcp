@@ -1,7 +1,7 @@
 # Installing the fenbs MCP server (for AI assistants)
 
-fenbs is the brain your AIs share: your projects, tasks, decisions and where you left off. There are two
-ways to connect. Prefer the first.
+fenbs is shared AI memory for your work, across ChatGPT, Claude, Cursor and all your AI agents: your
+projects, tasks, decisions and where you left off. There are two ways to connect. Prefer the first.
 
 ## 1. Remote server with browser sign-in (recommended, no token)
 
